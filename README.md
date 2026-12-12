@@ -1,6 +1,6 @@
-# Egor Popka
+# Crafty
 
-Minecraft modpacks with Create, magic and atmospheric horror.
+Minecraft packs with Create, magic, exploration and atmospheric horror.
 
 ## Downloads
 
@@ -8,7 +8,9 @@ Minecraft modpacks with Create, magic and atmospheric horror.
 
 ## Getting started
 
-Choose one pack and import it into a new X Minecraft Launcher profile. The first import requires internet access.
+Crafty 1.10.1 keeps the FancyMenu button layout, disables menu music and restores the backgrounds from Minecraft or your active resource packs. It also fixes menu compatibility in 1.19.2.
+
+Back up your worlds and import one full .mrpack into a fresh X Minecraft Launcher profile. Use a separate profile per game version.
 
 | Minecraft | Loader | Java | Memory |
 | --- | --- | --- | --- |
